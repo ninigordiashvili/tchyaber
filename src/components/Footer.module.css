@@ -1,0 +1,129 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding-block: 64px 32px;
+  background:
+    linear-gradient(180deg, transparent 0%, rgba(93, 208, 213, 0.04) 100%),
+    var(--bg);
+  position: relative;
+  z-index: 3;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+.logo {
+  height: 60px;
+  width: auto;
+}
+.quote {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 2vw, 28px);
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+  max-width: 18ch;
+  text-align: right;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--fg-muted);
+}
+.col a {
+  color: var(--fg);
+  transition: color 0.2s ease;
+}
+.col a:hover {
+  color: var(--accent);
+}
+
+.colTitle {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.signalLine {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent-glow);
+  animation: blink 2s ease-in-out infinite;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  flex-wrap: wrap;
+}
+.copy {
+  white-space: nowrap;
+}
+.tag {
+  color: var(--accent);
+}
+.barcode {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  height: 24px;
+  flex: 1;
+  justify-content: center;
+  min-width: 120px;
+}
+.barcode i {
+  display: inline-block;
+  height: 100%;
+  background: var(--fg-muted);
+  opacity: 0.5;
+}
+
+@media (max-width: 760px) {
+  .top { flex-direction: column; align-items: flex-start; }
+  .quote { text-align: left; }
+  .cols { grid-template-columns: repeat(2, 1fr); }
+  .bottom { justify-content: flex-start; }
+  .barcode { order: 3; }
+}
+@media (max-width: 460px) {
+  .cols { grid-template-columns: 1fr; }
+}
