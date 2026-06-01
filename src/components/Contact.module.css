@@ -1,6 +1,5 @@
 .section {
   border-top: 1px solid var(--border);
-  padding-top: calc(clamp(80px, 12vw, 160px) - 4px);
 }
 
 .header {

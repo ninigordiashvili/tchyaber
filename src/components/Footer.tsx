@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import styles from "./Footer.module.css";
 import { useT } from "@/lib/i18n";
 
@@ -10,31 +9,12 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
-        <div className={styles.top}>
-          <Image src="/logo.svg" alt="Tchyaber tattoo studio logo" width={220} height={75} className={styles.logo} />
-        </div>
-
         <div className={styles.cols}>
           <div className={styles.col}>
             <span className={styles.colTitle}>{t("footer.cols.studio")}</span>
             <p>{t("footer.studio.line1")}</p>
             <p>{t("footer.studio.line2")}</p>
             <p>{t("footer.studio.line3")}</p>
-          </div>
-          <div className={styles.col}>
-            <span className={styles.colTitle}>{t("footer.cols.navigate")}</span>
-            <a href="#top">{t("footer.nav.top")}</a>
-            <a href="#portfolio">{t("footer.nav.portfolio")}</a>
-            <a href="#designs">{t("footer.nav.designs")}</a>
-            <a href="#process">{t("footer.nav.process")}</a>
-            <a href="#about">{t("footer.nav.contact")}</a>
-          </div>
-          <div className={styles.col}>
-            <span className={styles.colTitle}>{t("footer.cols.channels")}</span>
-            <a href="https://instagram.com/tchyaber" target="_blank" rel="noreferrer">{t("footer.channels.instagram")}</a>
-            <a href="https://tiktok.com/@tchyaber" target="_blank" rel="noreferrer">{t("footer.channels.tiktok")}</a>
-            <a href="https://t.me/tchyaber" target="_blank" rel="noreferrer">{t("footer.channels.telegram")}</a>
-            <a href="mailto:ink@tchyaber.com">{t("footer.channels.email")}</a>
           </div>
           <div className={styles.col}>
             <span className={styles.colTitle}>{t("footer.cols.signal")}</span>
@@ -51,7 +31,6 @@ export default function Footer() {
               <i key={i} style={{ width: (i % 3) + 1 + "px" }} />
             ))}
           </span>
-          <span className={styles.tag}>{t("footer.tag")}</span>
         </div>
       </div>
     </footer>

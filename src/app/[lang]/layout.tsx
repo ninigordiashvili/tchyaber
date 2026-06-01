@@ -46,25 +46,16 @@ export async function generateMetadata(
   const isKa = lang === "ka";
 
   const title = isKa
-    ? "ჩაიბერი — კიბერნეტიკული ტატუ მხატვარი · თბილისი"
-    : "Tchyaber — Cybernetic Tattoo Artist · Tbilisi";
+    ? "ტატუ მხატვარი თბილისში · მორგებული ბლექვორქი და Fine Line · ჩაიბერი"
+    : "Tattoo Artist Tbilisi · Custom Blackwork & Fine Line · Tchyaber";
   const description = isKa
-    ? "მორგებული კიბერსიგილური, ბლექვორქი და უნიკალური ტატუ ჩაიბერისგან. მიწისქვეშა სტუდია თბილისში."
-    : "Custom cybersigil, blackwork and one-of-one tattoos by Tchyaber. Underground studio in Tbilisi, Georgia. Booking open.";
+    ? "მორგებული ბლექვორქი, fine line და ორნამენტული ტატუ ჩაიბერისგან. დამოუკიდებელი ტატუ სტუდია თბილისში, საქართველოში. დაჯავშნე კონსულტაცია — პასუხი 24 საათში."
+    : "Custom blackwork, fine line, and ornamental tattoos by Tchyaber. Independent tattoo studio in Tbilisi, Georgia. Book a consultation — reply within 24 hours.";
 
   return {
     metadataBase: new URL("https://tchyaber.com"),
     title: { default: title, template: "%s · Tchyaber" },
     description,
-    keywords: [
-      "tattoo Tbilisi",
-      "tattoo artist Georgia",
-      "blackwork tattoo",
-      "cybersigil tattoo",
-      "custom tattoo Tbilisi",
-      "ტატუ თბილისი",
-      "tchyaber",
-    ],
     applicationName: "Tchyaber",
     authors: [{ name: "Tchyaber" }],
     creator: "Tchyaber",

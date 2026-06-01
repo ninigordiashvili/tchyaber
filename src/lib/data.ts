@@ -26,11 +26,12 @@ export type Work = {
   year: string;
   span: "tall" | "wide" | "square";
   image?: string;
+  video?: string;
   focal?: string;
 };
 
 export const works: Work[] = [
-  { id: "w-01", index: "001", title: "Backpiece / Subject A", year: "2025", span: "tall", image: "/portfolio/01.png", focal: "50% 30%" },
+  { id: "w-01", index: "001", title: "Backpiece / Subject A", year: "2025", span: "tall", image: "/portfolio/01.png", video: "/portfolio/01.mp4", focal: "50% 30%" },
   { id: "w-02", index: "002", title: "Sleeves / Subject K", year: "2025", span: "wide", image: "/portfolio/02.png", focal: "50% 45%" },
   { id: "w-03", index: "003", title: "Backpiece / Subject M", year: "2024", span: "square", image: "/portfolio/03.png", focal: "50% 30%" },
   { id: "w-04", index: "004", title: "Backpiece / Subject R", year: "2024", span: "tall", image: "/portfolio/04.png", focal: "50% 30%" },

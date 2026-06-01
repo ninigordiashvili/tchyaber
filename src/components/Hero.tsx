@@ -14,7 +14,7 @@ const floatCards = [
 ];
 
 export default function Hero() {
-  const { t } = useT();
+  const { t, lang } = useT();
   const portraitRef = useRef<HTMLDivElement>(null);
   const l1g = t("hero.titleL1.glitch");
   const l1t = t("hero.titleL1.tail");
@@ -27,6 +27,10 @@ export default function Hero() {
   const [typed, setTyped] = useState<[string, string]>([fullL1, fullL2]);
 
   useEffect(() => {
+    if (typeof window !== "undefined" && sessionStorage.getItem("heroTyped") === "1") {
+      return;
+    }
+
     let cancelled = false;
     const timers: ReturnType<typeof setTimeout>[] = [];
     const wait = (ms: number) =>
@@ -34,12 +38,12 @@ export default function Hero() {
         const id = setTimeout(r, ms);
         timers.push(id);
       });
-    const SPEED = 55;
-    const LINE_DELAY = 260;
+    const SPEED = 28;
+    const LINE_DELAY = 140;
 
     const run = async () => {
       setTyped(["", ""]);
-      await wait(180);
+      await wait(120);
       if (cancelled) return;
       for (let i = 1; i <= fullL1.length; i++) {
         if (cancelled) return;
@@ -52,6 +56,9 @@ export default function Hero() {
         if (cancelled) return;
         setTyped((p) => [p[0], fullL2.slice(0, i)]);
         await wait(SPEED);
+      }
+      if (!cancelled) {
+        try { sessionStorage.setItem("heroTyped", "1"); } catch {}
       }
     };
 
@@ -189,7 +196,7 @@ export default function Hero() {
               </span>
             </motion.h1>
 
-            <h2 className="sr-only">{t("hero.seoTitle")}</h2>
+            <h2 className={styles.subhead}>{t("hero.seoTitle")}</h2>
 
             <div ref={portraitRef} className={styles.portraitWrap}>
               <div className={styles.portraitInner} style={{ transform: "rotateX(var(--rx,0)) rotateY(var(--ry,0)) translate3d(var(--mx,0), var(--my,0), 0)" }}>
@@ -282,7 +289,7 @@ export default function Hero() {
             <p className={styles.lede}>{t("hero.lede")}</p>
 
             <div className={styles.ctas}>
-              <a href="#process" className={styles.ctaPrimary}>
+              <a href={`/${lang}/book`} className={styles.ctaPrimary}>
                 <span>{t("hero.ctaBook")}</span>
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                   <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="currentColor" strokeWidth="1.4" />
