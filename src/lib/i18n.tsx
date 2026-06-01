@@ -1,10 +1,11 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState, useCallback } from "react";
+import { createContext, useContext, useCallback } from "react";
+import { useRouter, usePathname } from "next/navigation";
 
 export type Lang = "en" | "ka";
 
-type DictNode = string | { [k: string]: DictNode };
+type DictNode = string | DictNode[] | { [k: string]: DictNode };
 type Dict = { [k: string]: DictNode };
 
 const en: Dict = {
@@ -13,6 +14,7 @@ const en: Dict = {
     about: "About",
     designs: "Designs",
     portfolio: "Portfolio",
+    contact: "Contact",
     location: "TBILISI",
     switch: "ქა",
     switchLabel: "Switch to Georgian",
@@ -23,6 +25,7 @@ const en: Dict = {
     next: "NEXT SLOT · 06 / 26",
     titleL1: { glitch: "TRANSFORM", tail: "YOUR BODY" },
     titleL2: { head: "INTO", glitch: "ART" },
+    seoTitle: "Custom blackwork and cybersigil tattoo artist in Tbilisi, Georgia",
     subject: "SUBJECT",
     name: "TCHYABER",
     id: "// 0001 · TBS",
@@ -170,6 +173,7 @@ const ka: Dict = {
     about: "შესახებ",
     designs: "დიზაინები",
     portfolio: "პორტფოლიო",
+    contact: "კონტაქტი",
     location: "თბილისი",
     switch: "EN",
     switchLabel: "Switch to English",
@@ -180,6 +184,7 @@ const ka: Dict = {
     next: "მომდევნო თარიღი · 06 / 26",
     titleL1: { glitch: "გადააქციე", tail: "შენი სხეული" },
     titleL2: { head: "", glitch: "ხელოვნებად" },
+    seoTitle: "მორგებული ბლექვორქ და კიბერსიგილური ტატუ თბილისში",
     subject: "სუბიექტი",
     name: "TCHYABER",
     id: "// 0001 · TBS",
@@ -350,24 +355,26 @@ const I18nCtx = createContext<Ctx>({
   tObj: () => ({} as never),
 });
 
-export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en");
+export function LanguageProvider({
+  initialLang,
+  children,
+}: {
+  initialLang: Lang;
+  children: React.ReactNode;
+}) {
+  const lang = initialLang;
+  const router = useRouter();
+  const pathname = usePathname();
 
-  useEffect(() => {
-    const stored = (typeof window !== "undefined" && localStorage.getItem("lang")) as Lang | null;
-    if (stored === "en" || stored === "ka") {
-      setLangState(stored);
-      document.documentElement.lang = stored;
-    }
-  }, []);
-
-  const setLang = useCallback((l: Lang) => {
-    setLangState(l);
-    try {
-      localStorage.setItem("lang", l);
-    } catch {}
-    document.documentElement.lang = l;
-  }, []);
+  const setLang = useCallback(
+    (l: Lang) => {
+      if (l === lang) return;
+      document.cookie = `lang=${l}; path=/; max-age=31536000; SameSite=Lax`;
+      const next = pathname.replace(/^\/(en|ka)(?=\/|$)/, `/${l}`);
+      router.push(next || `/${l}`);
+    },
+    [lang, pathname, router],
+  );
 
   const t = useCallback(
     (key: string) => lookup(dicts[lang], key),

@@ -24,7 +24,7 @@ export default function Hero() {
   const fullL1 = l1t ? `${l1g} ${l1t}` : l1g;
   const fullL2 = l2h ? `${l2h} ${l2g}` : l2g;
 
-  const [typed, setTyped] = useState<[string, string]>(["", ""]);
+  const [typed, setTyped] = useState<[string, string]>([fullL1, fullL2]);
 
   useEffect(() => {
     let cancelled = false;
@@ -189,16 +189,19 @@ export default function Hero() {
               </span>
             </motion.h1>
 
+            <h2 className="sr-only">{t("hero.seoTitle")}</h2>
+
             <div ref={portraitRef} className={styles.portraitWrap}>
               <div className={styles.portraitInner} style={{ transform: "rotateX(var(--rx,0)) rotateY(var(--ry,0)) translate3d(var(--mx,0), var(--my,0), 0)" }}>
                 <div className={styles.scanlines} aria-hidden />
                 <div className={styles.portrait}>
                   <Image
                     src="/hero/portrait.png"
-                    alt="Tchyaber"
+                    alt="Tchyaber, tattoo artist based in Tbilisi, Georgia"
                     fill
                     sizes="(max-width: 900px) 70vw, 420px"
-                    priority
+                    preload
+                    fetchPriority="high"
                     className={styles.portraitImg}
                   />
                   <span className={styles.portraitTint} aria-hidden />

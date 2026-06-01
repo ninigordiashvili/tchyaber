@@ -52,7 +52,7 @@ export default function Catalogue() {
                     {w.image ? (
                       <Image
                         src={w.image}
-                        alt={w.title}
+                        alt={`${w.title} — tattoo by Tchyaber, Tbilisi ${w.year}`}
                         fill
                         sizes={isFeatured ? "(max-width: 900px) 100vw, 40vw" : "(max-width: 900px) 50vw, 20vw"}
                         className={styles.cardPhoto}
@@ -103,7 +103,7 @@ export default function Catalogue() {
                 <div className={styles.cardImage}>
                   <Image
                     src="/designs/mockup.png"
-                    alt={d.title}
+                    alt={`${d.title} — ${d.style} tattoo design for ${d.placement} (${d.size}) by Tchyaber, Tbilisi`}
                     fill
                     sizes="(max-width: 900px) 50vw, 20vw"
                     className={styles.designPhoto}
@@ -151,7 +151,7 @@ export default function Catalogue() {
                 {activeWork?.image && (
                   <Image
                     src={activeWork.image}
-                    alt={activeWork.title}
+                    alt={`${activeWork.title} — tattoo by Tchyaber, Tbilisi ${activeWork.year}`}
                     fill
                     sizes="(max-width: 900px) 100vw, 540px"
                     className={styles.lightboxPhoto}
@@ -161,7 +161,7 @@ export default function Catalogue() {
                 {activeDesign && (
                   <Image
                     src="/designs/mockup.png"
-                    alt={activeDesign.title}
+                    alt={`${activeDesign.title} — ${activeDesign.style} tattoo design for ${activeDesign.placement} (${activeDesign.size}) by Tchyaber, Tbilisi`}
                     fill
                     sizes="(max-width: 900px) 100vw, 540px"
                     className={styles.lightboxDesign}

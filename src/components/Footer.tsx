@@ -11,8 +11,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
         <div className={styles.top}>
-          <Image src="/logo.svg" alt="tchyaber" width={220} height={75} className={styles.logo} />
-          <p className={styles.quote}>“{t("footer.quote")}”</p>
+          <Image src="/logo.svg" alt="Tchyaber tattoo studio logo" width={220} height={75} className={styles.logo} />
         </div>
 
         <div className={styles.cols}>

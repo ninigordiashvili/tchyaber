@@ -594,6 +594,15 @@
   color: var(--accent);
 }
 
+@media (min-width: 721px) {
+  .bottomMeta {
+    margin-top: 48px;
+  }
+  .hero {
+    padding-bottom: 80px;
+  }
+}
+
 @media (max-width: 960px) {
   .stage {
     grid-template-columns: 1fr;

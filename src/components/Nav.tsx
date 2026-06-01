@@ -13,8 +13,8 @@ export default function Nav() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const links = [
-    { href: "#designs", label: t("nav.designs") },
     { href: "#portfolio", label: t("nav.portfolio") },
+    { href: "#about", label: t("nav.contact") },
   ];
 
   useEffect(() => {
@@ -92,7 +92,7 @@ export default function Nav() {
         </nav>
 
         <a href="#top" className={styles.brand} aria-label="Tchyaber — home">
-          <Image src="/logo.svg" alt="tchyaber" width={140} height={50} priority />
+          <Image src="/logo.svg" alt="Tchyaber tattoo studio logo" width={140} height={50} preload />
         </a>
 
         <div className={styles.right}>
