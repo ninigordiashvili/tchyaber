@@ -8,9 +8,8 @@ import { useT } from "@/lib/i18n";
 type StepT = { title: string; duration: string; body: string };
 
 export default function Process() {
-  const { t, tArr, tObj } = useT();
+  const { t, tObj } = useT();
   const stepsTrans = tObj<StepT[]>("process.steps");
-  const prep = tArr("process.prep");
 
   return (
     <section id="process" className={`section ${styles.section}`}>
@@ -22,27 +21,6 @@ export default function Process() {
           </div>
           <p className="body-lg">{t("process.lede")}</p>
         </header>
-
-        <div className={styles.terminal}>
-          <div className={styles.termHead}>
-            <span className={styles.termDot} />
-            <span className={styles.termDot} />
-            <span className={styles.termDot} />
-            <span className={styles.termPath}>tchyaber@tbs ~ / booking.sh</span>
-          </div>
-          <div className={styles.termBody}>
-            <span className={styles.termLine}>
-              <span className={styles.termPrompt}>$</span> {t("process.termRun")}
-              <span className={styles.termOk}>{t("process.termOk")}</span>
-            </span>
-            <span className={styles.termLine}>
-              <span className={styles.termPrompt}>$</span> {t("process.termSteps")} <b>{processSteps.length}</b>
-            </span>
-            <span className={`${styles.termLine} ${styles.termComment}`}>
-              {t("process.termComment")}
-            </span>
-          </div>
-        </div>
 
         <ol className={styles.steps}>
           {processSteps.map((s, i) => {
@@ -71,13 +49,6 @@ export default function Process() {
             );
           })}
         </ol>
-
-        <aside className={styles.callout}>
-          <span className="bracket-label">{t("process.prepTitle")}</span>
-          <ul className={styles.checklist}>
-            {prep.map((item, i) => <li key={i}>{item}</li>)}
-          </ul>
-        </aside>
       </div>
     </section>
   );

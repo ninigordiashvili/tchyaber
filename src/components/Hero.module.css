@@ -225,6 +225,17 @@
   display: inline;
 }
 
+.subhead {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: -16px;
+  margin-bottom: 0;
+}
+
 .cursor {
   display: inline-block;
   width: 0.55em;
@@ -274,7 +285,7 @@
   position: relative;
   width: min(420px, 70vw);
   aspect-ratio: 3 / 4;
-  margin-top: 8px;
+  margin: 8px auto 0;
   perspective: 1200px;
 }
 
@@ -309,7 +320,7 @@
 
 .portraitImg {
   object-fit: cover;
-  object-position: 50% 30%;
+  object-position: 35% 65%;
   z-index: 1;
   filter:
     grayscale(1)
@@ -619,7 +630,7 @@
     display: none;
   }
   .portraitWrap {
-    margin-inline: 0;
+    margin-inline: auto;
   }
 }
 
@@ -639,10 +650,10 @@
     font-size: clamp(20px, 7vw, 36px);
   }
   .hero {
-    padding-bottom: 0;
-    min-height: 98vh;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    min-height: 100svh;
   }
   .bottomMeta {
-    margin-bottom: -6px;
+    margin-bottom: 0;
   }
 }

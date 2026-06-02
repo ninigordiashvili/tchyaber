@@ -1,0 +1,60 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(7, 11, 14, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(20px, 4vw, 60px) clamp(16px, 3vw, 40px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  background: var(--bg);
+  border: 1px solid var(--border-bright);
+  margin: auto;
+  box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.7), 0 0 0 1px var(--accent-glow-soft);
+}
+
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-bright);
+  background: rgba(14, 20, 24, 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--fg);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.close:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-glow-soft);
+}
+
+@media (max-width: 600px) {
+  .backdrop {
+    padding: 12px;
+  }
+  .close {
+    width: 36px;
+    height: 36px;
+    top: 12px;
+    right: 12px;
+  }
+}

@@ -1,0 +1,133 @@
+.article {
+  padding-top: clamp(40px, 6vw, 80px);
+  padding-bottom: clamp(60px, 8vw, 120px);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 48px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  margin: 0 0 12px;
+}
+
+.updated {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin: 0;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.7;
+  color: var(--fg);
+}
+
+.lede {
+  font-size: clamp(16px, 1.3vw, 18px);
+  color: var(--fg);
+  margin-bottom: 16px;
+}
+
+.body h2 {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+  margin: 32px 0 8px;
+}
+
+.body p {
+  color: var(--fg-muted);
+  margin: 0;
+}
+
+.body p strong {
+  color: var(--fg);
+  font-weight: 500;
+}
+
+.body ul {
+  list-style: none;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--fg-muted);
+}
+
+.body ul li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.body ul li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.body a {
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 1px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.body a:hover {
+  color: var(--accent-bright);
+  border-color: var(--accent-bright);
+}
+
+.note {
+  margin-top: 40px;
+  padding: 14px 16px;
+  border: 1px dashed var(--border-bright);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--fg-dim);
+  background: var(--bg-card);
+}
+
+@media (max-width: 600px) {
+  .article {
+    padding-top: 32px;
+    padding-bottom: 60px;
+  }
+  .header {
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+  }
+  .body h2 {
+    margin: 24px 0 6px;
+  }
+}

@@ -1,6 +1,5 @@
 .section {
   border-top: 1px solid var(--border);
-  padding-top: calc(clamp(80px, 12vw, 160px) - 4px);
 }
 
 .header {
@@ -24,9 +23,8 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
-  margin-bottom: 64px;
 }
 
 .card {
@@ -109,57 +107,11 @@
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.cta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  padding: 32px;
-  border: 1px solid var(--border-bright);
-  background:
-    linear-gradient(135deg, var(--accent-glow-soft), transparent 60%),
-    var(--bg-card);
-  flex-wrap: wrap;
-}
-.cta > div {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.ctaText {
-  font-family: var(--font-display);
-  font-size: clamp(22px, 3vw, 36px);
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
-}
-
-.ctaBtn {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 16px 24px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--bg);
-  background: var(--accent);
-  border: 1px solid var(--accent);
-  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-}
-.ctaBtn:hover {
-  background: var(--accent-bright);
-  box-shadow: 0 0 32px var(--accent-glow);
-  transform: translateY(-1px);
-}
-
 @media (max-width: 1100px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 760px) {
   .header { grid-template-columns: 1fr; gap: 16px; }
-  .cta { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 460px) {
   .grid { grid-template-columns: 1fr; }

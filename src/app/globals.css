@@ -138,7 +138,7 @@ video {
 }
 
 .section {
-  padding-block: clamp(80px, 12vw, 160px);
+  padding-block: calc(clamp(80px, 12vw, 160px) - 24px);
   position: relative;
 }
 
