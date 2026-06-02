@@ -1,9 +1,7 @@
 .footer {
   border-top: 1px solid var(--border);
-  padding-block: 56px 28px;
-  background:
-    linear-gradient(180deg, transparent 0%, rgba(93, 208, 213, 0.04) 100%),
-    var(--bg);
+  padding-block: 48px 24px;
+  background: var(--bg);
   position: relative;
   z-index: 3;
 }
@@ -11,97 +9,107 @@
 .inner {
   display: flex;
   flex-direction: column;
-  gap: 40px;
 }
 
-.cols {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
-}
-
-.col {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 14px;
-  color: var(--fg-muted);
-}
-
-.colTitle {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 8px;
-}
-
-.signalLine {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 8px var(--accent-glow);
-  animation: blink 2s ease-in-out infinite;
-}
-
-.bottom {
+.top {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 24px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
+  gap: 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--fg-muted);
   flex-wrap: wrap;
 }
 
-.copy {
-  white-space: nowrap;
+.brandLabel {
+  color: var(--accent);
 }
 
-.barcode {
-  display: inline-flex;
+.brandMeta {
+  color: var(--fg-muted);
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.nav a {
+  color: var(--fg);
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+.bottom {
+  display: flex;
   align-items: center;
-  gap: 1px;
-  height: 24px;
-  flex: 1;
-  justify-content: flex-end;
-  min-width: 120px;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
-.barcode i {
-  display: inline-block;
-  height: 100%;
-  background: var(--fg-muted);
-  opacity: 0.5;
+.copy {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
 }
 
-@media (max-width: 760px) {
+.legal {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  transition: color 0.2s ease;
+}
+
+.legal:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
   .footer {
-    padding-block: 40px 24px;
+    padding-block: 32px 20px;
   }
-  .cols {
-    grid-template-columns: 1fr;
-    gap: 24px;
+  .top {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+    padding-bottom: 20px;
+    margin-bottom: 16px;
   }
-  .bottom {
+  .brand {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    align-items: center;
+    gap: 6px;
   }
-  .barcode {
-    justify-content: flex-start;
+  .brandLabel {
+    display: none;
+  }
+  .nav {
+    gap: 20px;
   }
 }

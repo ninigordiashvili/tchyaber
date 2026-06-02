@@ -3,6 +3,11 @@
   padding-bottom: clamp(60px, 8vw, 120px);
 }
 
+.articleModal {
+  padding-top: clamp(48px, 5vw, 64px);
+  padding-bottom: clamp(40px, 5vw, 64px);
+}
+
 .back {
   display: inline-flex;
   align-items: center;

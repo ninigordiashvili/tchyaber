@@ -21,7 +21,7 @@ const en: Dict = {
     switchLabel: "Switch to Georgian",
   },
   hero: {
-    meta: { est: "EST", loc: "LOC", sys: "SYS" },
+    meta: { est: "SINCE", loc: "LOC", sys: "SYS" },
     status: "STATUS · BOOKING OPEN",
     next: "NEXT SLOT · 06 / 26",
     titleL1: { glitch: "TRANSFORM", tail: "YOUR BODY" },
@@ -152,44 +152,6 @@ const en: Dict = {
       },
     ],
   },
-  booking: {
-    eyebrow: "01 / Booking",
-    title: "Send a brief",
-    lede:
-      "The fastest path to a real reply. Fill the brief, attach references if you have them, pick the channel you want us to respond on.",
-    fields: {
-      name: "Your name",
-      channel: "Reply channel",
-      handle: "Handle / email",
-      placement: "Placement",
-      placementHint: "e.g. right forearm, back, ribs",
-      size: "Size",
-      sizePlaceholder: "Select size",
-      brief: "Tattoo brief",
-      briefHint: "Style, mood, references, anything we should know. 1–3 short paragraphs is perfect.",
-      urls: "Reference links",
-      urlsHint: "Instagram / Pinterest / Drive links, one per line. Optional.",
-      files: "Reference images",
-      filesHint: "Up to 5, max 10 MB each. Optional.",
-      filesBtn: "Choose images",
-    },
-    submit: "Send your tattoo brief",
-    submitting: "Sending…",
-    reply: "Reply within 24 hours",
-    success: {
-      title: "Brief received.",
-      body:
-        "We'll get back to you within 24 hours on the channel you picked. Check spam if you chose email.",
-      again: "Send another brief",
-    },
-    errors: {
-      generic: "Something went wrong. Try again or message us on Telegram.",
-      network: "Network error. Check your connection and try again.",
-      notImage: "\"{name}\" is not an image.",
-      tooLarge: "\"{name}\" exceeds 10 MB. Compress it and try again.",
-      maxFiles: "Maximum {n} images.",
-    },
-  },
   contact: {
     eyebrow: "04 / Contact",
     titleA: "Open",
@@ -200,27 +162,22 @@ const en: Dict = {
       Instagram: "Primary feed · DM open",
       TikTok: "Process · timelapse",
       Telegram: "Fastest reply channel",
+      WhatsApp: "Voice notes welcome",
+      Facebook: "Studio updates",
       Email: "Briefs · press · collab",
     },
-    ctaEyebrow: "Ready to get inked?",
-    ctaText: "Send a DM with reference and placement —\nexpect a reply within 24 hours.",
-    ctaBtn: "Open Telegram",
+  },
+  bookCta: {
+    sendVia: "Send your brief via",
+    prefilled: "Pre-filled",
+    copyOnTap: "Copies reference",
+    copied: "Copied — paste in chat",
+    hint: "Reference auto-copied to clipboard",
   },
   footer: {
-    cols: {
-      studio: "Studio",
-      signal: "Signal",
-    },
-    studio: {
-      line1: "Tbilisi · Georgia",
-      line2: "By appointment only",
-      line3: "Open Wed — Sun",
-    },
-    signal: {
-      online: "System online",
-      version: "tchyaber.os v3.1",
-      sync: "last sync",
-    },
+    brand: "Tchyaber",
+    meta: "Tbilisi · Georgia · By appointment only",
+    navLabel: "Footer navigation",
     rights: "All rights reserved",
   },
 };
@@ -238,7 +195,7 @@ const ka: Dict = {
     switchLabel: "Switch to English",
   },
   hero: {
-    meta: { est: "EST", loc: "LOC", sys: "SYS" },
+    meta: { est: "SINCE", loc: "LOC", sys: "SYS" },
     status: "სტატუსი · ჯავშანი ღიაა",
     next: "მომდევნო თარიღი · 06 / 26",
     titleL1: { glitch: "გადააქციე", tail: "შენი სხეული" },
@@ -248,7 +205,7 @@ const ka: Dict = {
     name: "TCHYABER",
     id: "// 0001 · TBS",
     lede:
-      "დამოუკიდებელი ტატუ სტუდია თბილისში, საქართველოში. ჩაიბერი ქმნის მორგებულ ბლექვორქს, fine line-ს, გეომეტრიულ და ორნამენტულ ნამუშევრებს — ყოველი ტატუ ერთი კლიენტისთვის იხატება, არასოდეს მეორდება. ჯავშანი კონსულტაციით, პასუხი 24 საათში.",
+      "დამოუკიდებელი ტატუ სტუდია თბილისში, საქართველოში. ჭიაბერი ქმნის მორგებულ ბლექვორქს, fine line-ს, გეომეტრიულ და ორნამენტულ ნამუშევრებს — ყოველი ტატუ ერთი კლიენტისთვის იხატება, არასოდეს მეორდება. ჯავშანი კონსულტაციით, პასუხი 24 საათში.",
     ctaBook: "დაჯავშნე ტატუ კონსულტაცია",
     ctaView: "ნახე შეხორცებული ტატუები",
     scroll: "გადახედე",
@@ -291,14 +248,14 @@ const ka: Dict = {
     items: [
       {
         q: "როგორ დავჯავშნო ტატუ სესია თბილისში?",
-        a: "გამოაგზავნე ბრიფი Instagram-ით ან Telegram-ით სარეფერენსო სურათებით, მიახლოებითი ზომით და განთავსების ადგილით. პასუხს მიიღებ ერთ სამუშაო დღეში. Walk-in-ები არ მიიღება — ჩაიბერი სტუდიაში ყოველი ტატუ მხოლოდ წინასწარი ჯავშნით კეთდება.",
+        a: "გამოაგზავნე ბრიფი Instagram-ით ან Telegram-ით სარეფერენსო სურათებით, მიახლოებითი ზომით და განთავსების ადგილით. პასუხს მიიღებ ერთ სამუშაო დღეში. Walk-in-ები არ მიიღება — ჭიაბერი სტუდიაში ყოველი ტატუ მხოლოდ წინასწარი ჯავშნით კეთდება.",
       },
       {
         q: "რა ღირს ტატუ თბილისში?",
         a: "ფასი იცვლება ნამუშევრის მიხედვით და არა საათობრივად — დამოკიდებულია სტილზე, ზომაზე, განთავსებაზე და სესიების რაოდენობაზე. მოკლე კონსულტაცია იძლევა ფასის დადასტურებულ დიაპაზონს ვალდებულების გარეშე.",
       },
       {
-        q: "რა არის დეპოზიტის პოლიტიკა ჩაიბერთან?",
+        q: "რა არის დეპოზიტის პოლიტიკა ჭიაბერთან?",
         a: "30% უკან დაუბრუნებელი დეპოზიტი იცავს თარიღს და ფარავს დიზაინის დროს. დარჩენილი თანხა იხდება სესიის დროს — ნაღდი, ბარათი ან გადარიცხვა.",
       },
       {
@@ -319,15 +276,15 @@ const ka: Dict = {
       },
       {
         q: "სტუდია ლიცენზირებული და სტერილურია?",
-        a: "დიახ. ჩაიბერი სტუდია იცავს სრულ სტერილურ პროტოკოლს — ერთჯერადი ნემსები, ავტოკლავირებული აღჭურვილობა, ახალი ბარიერული ფირი ყოველ ზედაპირზე. დოკუმენტაცია მოთხოვნით ხელმისაწვდომია.",
+        a: "დიახ. ჭიაბერი სტუდია იცავს სრულ სტერილურ პროტოკოლს — ერთჯერადი ნემსები, ავტოკლავირებული აღჭურვილობა, ახალი ბარიერული ფირი ყოველ ზედაპირზე. დოკუმენტაცია მოთხოვნით ხელმისაწვდომია.",
       },
       {
         q: "აკეთებთ ტატუს პირველი კლიენტებისთვის?",
         a: "კვირაში თითქმის ყოველთვის გვყავს პირველი კლიენტები. კონსულტაცია გადაგიყვანს ყველაფერში — რას უნდა ელოდო, როგორ მოემზადო, რა მოვლა იქნება საჭირო. პატარა ნაწილები და მოკლე სესიები კარგი დასაწყისია.",
       },
       {
-        q: "რა სტილებში მუშაობს ჩაიბერი?",
-        a: "მორგებული ბლექვორქი, fine line, ორნამენტული, გეომეტრიული და მკვეთრი ლაინვორქი. Cover-up-ები განიხილება ცალკ-ცალკე. ჩაიბერი არ აკეთებს რეალიზმს, აკვარელს ან ფერად პორტრეტებს.",
+        q: "რა სტილებში მუშაობს ჭიაბერი?",
+        a: "მორგებული ბლექვორქი, fine line, ორნამენტული, გეომეტრიული და მკვეთრი ლაინვორქი. Cover-up-ები განიხილება ცალკ-ცალკე. ჭიაბერი არ აკეთებს რეალიზმს, აკვარელს ან ფერად პორტრეტებს.",
       },
     ],
   },
@@ -335,7 +292,7 @@ const ka: Dict = {
     eyebrow: "03 / პროცესი",
     title: "ჯავშნის პროცესი · რას უნდა ელოდო",
     lede:
-      "ყოველი ტატუ ჩაიბერ სტუდიაში თბილისში იწყება საუბრით — განვიხილავთ კონცეფციას, ვხატავთ დიზაინს, შემდეგ ვნიშნავთ სესიას. აი რას უნდა ელოდო პირველი მესიჯიდან შეხორცებულ შედეგამდე.",
+      "ყოველი ტატუ ჭიაბერ სტუდიაში თბილისში იწყება საუბრით — განვიხილავთ კონცეფციას, ვხატავთ დიზაინს, შემდეგ ვნიშნავთ სესიას. აი რას უნდა ელოდო პირველი მესიჯიდან შეხორცებულ შედეგამდე.",
     steps: [
       {
         title: "პირველი კონტაქტი · ბრიფის გამოგზავნა",
@@ -369,75 +326,32 @@ const ka: Dict = {
       },
     ],
   },
-  booking: {
-    eyebrow: "01 / ჯავშანი",
-    title: "გამოაგზავნე ბრიფი",
-    lede:
-      "ყველაზე სწრაფი გზა რეალური პასუხისთვის. შეავსე ბრიფი, ატვირთე რეფერენსები თუ გაქვს, აირჩიე არხი სადაც გინდა პასუხი მიიღო.",
-    fields: {
-      name: "შენი სახელი",
-      channel: "პასუხის არხი",
-      handle: "Handle / ელ. ფოსტა",
-      placement: "განთავსება",
-      placementHint: "მაგ. მარჯვენა წინამხარი, ზურგი, ნეკნები",
-      size: "ზომა",
-      sizePlaceholder: "აირჩიე ზომა",
-      brief: "ტატუს ბრიფი",
-      briefHint: "სტილი, განწყობა, რეფერენსები, ნებისმიერი დეტალი. 1–3 მოკლე აბზაცი იდეალურია.",
-      urls: "რეფერენს ბმულები",
-      urlsHint: "Instagram / Pinterest / Drive ბმულები, თითო ხაზზე. არასავალდებულო.",
-      files: "რეფერენს სურათები",
-      filesHint: "მაქს. 5, თითო მაქს. 10 MB. არასავალდებულო.",
-      filesBtn: "აირჩიე სურათები",
-    },
-    submit: "გაგზავნე შენი ტატუ ბრიფი",
-    submitting: "იგზავნება…",
-    reply: "პასუხი 24 საათში",
-    success: {
-      title: "ბრიფი მიღებულია.",
-      body:
-        "გიპასუხებთ 24 საათში არჩეულ არხზე. თუ აირჩიე ელ. ფოსტა — შეამოწმე სპამიც.",
-      again: "გამოაგზავნე კიდევ ერთი ბრიფი",
-    },
-    errors: {
-      generic: "რაღაც შეცდომა მოხდა. სცადე ხელახლა ან მოგვწერე Telegram-ზე.",
-      network: "ქსელის შეცდომა. შეამოწმე კავშირი და სცადე ხელახლა.",
-      notImage: "\"{name}\" სურათი არ არის.",
-      tooLarge: "\"{name}\" აღემატება 10 MB-ს. შეკუმშე და სცადე ხელახლა.",
-      maxFiles: "მაქსიმუმ {n} სურათი.",
-    },
-  },
   contact: {
     eyebrow: "04 / კონტაქტი",
     titleA: "ღია",
     titleB: "არხები",
     lede:
-      "აირჩიე არხი და მოგვწერე ბრიფი. Telegram ყველაზე სწრაფია, Instagram — ვიზუალური რეფერენსებისთვის, ელ. ფოსტა — პრესისთვის და კოლაბორაციებისთვის. ჩაიბერი არის დამოუკიდებელი ტატუ სტუდია თბილისში — მორგებული ბლექვორქი, fine line, გეომეტრიული და ორნამენტული ნამუშევრები, მათ შორის cover-up-ები.",
+      "აირჩიე არხი და მოგვწერე ბრიფი. Telegram ყველაზე სწრაფია, Instagram — ვიზუალური რეფერენსებისთვის, ელ. ფოსტა — პრესისთვის და კოლაბორაციებისთვის. ჭიაბერი არის დამოუკიდებელი ტატუ სტუდია თბილისში — მორგებული ბლექვორქი, fine line, გეომეტრიული და ორნამენტული ნამუშევრები, მათ შორის cover-up-ები.",
     socialMeta: {
       Instagram: "მთავარი ფიდი · DM ღია",
       TikTok: "პროცესი · ვიდეო",
       Telegram: "ყველაზე სწრაფი არხი",
+      WhatsApp: "ხმოვანი მესიჯიც მისაღებია",
+      Facebook: "სტუდიის სიახლეები",
       Email: "ბრიფი · პრესა · კოლაბი",
     },
-    ctaEyebrow: "მზად ხარ ტატუსთვის?",
-    ctaText: "გამოგვიგზავნე DM რეფერენსით და განთავსებით —\nპასუხს მიიღებ 24 საათში.",
-    ctaBtn: "გახსენი Telegram",
+  },
+  bookCta: {
+    sendVia: "გაგზავნე ბრიფი",
+    prefilled: "შევსებული",
+    copyOnTap: "კოპირდება რეფერენსი",
+    copied: "დაკოპირდა — ჩასვი ჩატში",
+    hint: "რეფერენსი ავტომატურად ჩაიწერა ბუფერში",
   },
   footer: {
-    cols: {
-      studio: "სტუდია",
-      signal: "სიგნალი",
-    },
-    studio: {
-      line1: "თბილისი · საქართველო",
-      line2: "მხოლოდ წინასწარი ჯავშნით",
-      line3: "ღიაა ოთხ. — კვ.",
-    },
-    signal: {
-      online: "სისტემა ხაზზე",
-      version: "tchyaber.os v3.1",
-      sync: "ბოლო სინქი",
-    },
+    brand: "ჭიაბერი",
+    meta: "თბილისი · საქართველო · მხოლოდ წინასწარი ჯავშნით",
+    navLabel: "ფუტერის ნავიგაცია",
     rights: "ყველა უფლება დაცულია",
   },
 };

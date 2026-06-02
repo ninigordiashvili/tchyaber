@@ -6,15 +6,15 @@ const BASE = "https://tchyaber.com";
 const LOCALES = ["en", "ka"] as const;
 
 const HERO_IMAGES = [
-  `${BASE}/hero/portrait.png`,
-  `${BASE}/hero/01.png`,
-  `${BASE}/hero/02.png`,
-  `${BASE}/hero/03.png`,
-  `${BASE}/hero/04.png`,
-  `${BASE}/portfolio/01.png`,
-  `${BASE}/portfolio/02.png`,
-  `${BASE}/portfolio/03.png`,
-  `${BASE}/portfolio/04.png`,
+  `${BASE}/hero/portrait.avif`,
+  `${BASE}/hero/01.avif`,
+  `${BASE}/hero/02.avif`,
+  `${BASE}/hero/03.avif`,
+  `${BASE}/hero/04.avif`,
+  `${BASE}/portfolio/01.avif`,
+  `${BASE}/portfolio/02.avif`,
+  `${BASE}/portfolio/03.avif`,
+  `${BASE}/portfolio/04.avif`,
 ];
 
 const LANG_ALTERNATES = {
@@ -25,14 +25,6 @@ const LANG_ALTERNATES = {
   },
 };
 
-const BOOK_ALTERNATES = {
-  languages: {
-    en: `${BASE}/en/book`,
-    ka: `${BASE}/ka/book`,
-    "x-default": `${BASE}/en/book`,
-  },
-};
-
 const FAQ_ALTERNATES = {
   languages: {
     en: `${BASE}/en/faq`,
@@ -40,6 +32,7 @@ const FAQ_ALTERNATES = {
     "x-default": `${BASE}/en/faq`,
   },
 };
+
 
 function workAlternates(slug: string) {
   return {
@@ -67,10 +60,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const corePages: MetadataRoute.Sitemap = [
     { url: `${BASE}/en`, lastModified: now, changeFrequency: "weekly", priority: 1.0, alternates: LANG_ALTERNATES, images: HERO_IMAGES },
     { url: `${BASE}/ka`, lastModified: now, changeFrequency: "weekly", priority: 0.9, alternates: LANG_ALTERNATES, images: HERO_IMAGES },
-    { url: `${BASE}/en/book`, lastModified: now, changeFrequency: "monthly", priority: 0.8, alternates: BOOK_ALTERNATES },
-    { url: `${BASE}/ka/book`, lastModified: now, changeFrequency: "monthly", priority: 0.7, alternates: BOOK_ALTERNATES },
     { url: `${BASE}/en/faq`, lastModified: now, changeFrequency: "monthly", priority: 0.7, alternates: FAQ_ALTERNATES },
     { url: `${BASE}/ka/faq`, lastModified: now, changeFrequency: "monthly", priority: 0.6, alternates: FAQ_ALTERNATES },
+    { url: `${BASE}/en/privacy`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
   ];
 
   const workPages: MetadataRoute.Sitemap = LOCALES.flatMap((lang) =>
@@ -96,7 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "monthly" as const,
         priority: lang === "en" ? 0.6 : 0.5,
         alternates: designAlternates(slug),
-        images: [`${BASE}/designs/mockup.png`],
+        images: [`${BASE}/designs/mockup.avif`],
       };
     }),
   );

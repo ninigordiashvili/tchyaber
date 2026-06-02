@@ -9,10 +9,10 @@ export async function generateMetadata(
   const { lang } = await params;
   const isKa = lang === "ka";
   const title = isKa
-    ? "ხშირად დასმული კითხვები — ჩაიბერი ტატუ თბილისი"
+    ? "ხშირად დასმული კითხვები — ჭიაბერი ტატუ თბილისი"
     : "FAQ · Tattoo Booking, Pricing & Aftercare — Tchyaber Tbilisi";
   const description = isKa
-    ? "პასუხები ხშირად დასმულ კითხვებზე ტატუს ჯავშანზე, ფასებზე, სესიებზე, სტერილურობასა და მოვლაზე ჩაიბერ სტუდიაში თბილისში."
+    ? "პასუხები ხშირად დასმულ კითხვებზე ტატუს ჯავშანზე, ფასებზე, სესიებზე, სტერილურობასა და მოვლაზე ჭიაბერ სტუდიაში თბილისში."
     : "Answers to common questions about tattoo booking, pricing, sessions, sterility, aftercare, and styles at the Tchyaber studio in Tbilisi.";
   return {
     title,

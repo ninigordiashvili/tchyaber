@@ -31,10 +31,10 @@ export type Work = {
 };
 
 export const works: Work[] = [
-  { id: "w-01", index: "001", title: "Backpiece / Subject A", year: "2025", span: "tall", image: "/portfolio/01.png", video: "/portfolio/01.mp4", focal: "50% 30%" },
-  { id: "w-02", index: "002", title: "Sleeves / Subject K", year: "2025", span: "wide", image: "/portfolio/02.png", focal: "50% 45%" },
-  { id: "w-03", index: "003", title: "Backpiece / Subject M", year: "2024", span: "square", image: "/portfolio/03.png", focal: "50% 30%" },
-  { id: "w-04", index: "004", title: "Backpiece / Subject R", year: "2024", span: "tall", image: "/portfolio/04.png", focal: "50% 30%" },
+  { id: "w-01", index: "001", title: "Backpiece / Subject A", year: "2025", span: "tall", image: "/portfolio/01.avif", video: "/portfolio/01.mp4", focal: "50% 30%" },
+  { id: "w-02", index: "002", title: "Sleeves / Subject K", year: "2025", span: "wide", image: "/portfolio/02.avif", focal: "50% 45%" },
+  { id: "w-03", index: "003", title: "Backpiece / Subject M", year: "2024", span: "square", image: "/portfolio/03.avif", focal: "50% 30%" },
+  { id: "w-04", index: "004", title: "Backpiece / Subject R", year: "2024", span: "tall", image: "/portfolio/04.avif", focal: "50% 30%" },
   { id: "w-05", index: "005", title: "Forearm / Subject N", year: "2024", span: "square" },
   { id: "w-06", index: "006", title: "Neck / Subject Y", year: "2023", span: "wide" },
 ];
@@ -89,6 +89,8 @@ export type Social = {
 export const socials: Social[] = [
   { label: "Instagram", handle: "@tchyaber", href: "https://instagram.com/tchyaber", meta: "Primary feed · DM open" },
   { label: "TikTok", handle: "@tchyaber", href: "https://tiktok.com/@tchyaber", meta: "Process · timelapse" },
+  { label: "Facebook", handle: "tchyaber", href: "https://facebook.com/tchyaber", meta: "Studio updates" },
+  { label: "WhatsApp", handle: "+995 5XX XX XX XX", href: "https://wa.me/9955XXXXXXXX", meta: "Voice notes welcome" },
   { label: "Telegram", handle: "@tchyaber", href: "https://t.me/tchyaber", meta: "Fastest reply channel" },
   { label: "Email", handle: "ink@tchyaber.com", href: "mailto:ink@tchyaber.com", meta: "Briefs · press · collab" },
 ];

@@ -39,7 +39,7 @@ export function getDesignBySlug(slug: string): Design | undefined {
 
 export function getWorkDescription(work: Work, lang: string): string {
   if (lang === "ka") {
-    return `${work.year} წლის შეხორცებული ტატუ ჩაიბერისგან, თბილისიდან. ერთი კლიენტისთვის შექმნილი მორგებული ნამუშევარი — ბლექვორქი და მკვეთრი ლაინვორქი დამოუკიდებელი სტუდიის ხელწერით. ყოველი ნამუშევარი უნიკალურია და არასოდეს მეორდება.`;
+    return `${work.year} წლის შეხორცებული ტატუ ჭიაბერისგან, თბილისიდან. ერთი კლიენტისთვის შექმნილი მორგებული ნამუშევარი — ბლექვორქი და მკვეთრი ლაინვორქი დამოუკიდებელი სტუდიის ხელწერით. ყოველი ნამუშევარი უნიკალურია და არასოდეს მეორდება.`;
   }
   return `A ${work.year} healed tattoo by Tchyaber, documented at the independent studio in Tbilisi, Georgia. A custom piece drawn for a single client — blackwork and bold linework in the studio's signature style. Every work is one-of-one and never reused.`;
 }
@@ -66,7 +66,7 @@ const STATUS_KA: Record<Design["status"], string> = {
 
 export function getDesignDescription(design: Design, lang: string): string {
   if (lang === "ka") {
-    return `${design.style} ტატუ დიზაინი ${design.placement}-ისთვის, ${design.size} ზომის, ჩაიბერისგან — დამოუკიდებელი ტატუ სტუდია თბილისში. ერთჯერადი ფლეში: დაჯავშნის შემდეგ აღარასოდეს მეორდება. სტატუსი: ${STATUS_KA[design.status]}.`;
+    return `${design.style} ტატუ დიზაინი ${design.placement}-ისთვის, ${design.size} ზომის, ჭიაბერისგან — დამოუკიდებელი ტატუ სტუდია თბილისში. ერთჯერადი ფლეში: დაჯავშნის შემდეგ აღარასოდეს მეორდება. სტატუსი: ${STATUS_KA[design.status]}.`;
   }
   const sizeWord = SIZE_EN[design.size] ?? design.size;
   return `A ${sizeWord} ${design.style.toLowerCase()} tattoo design for the ${design.placement.toLowerCase()}, by Tchyaber's independent studio in Tbilisi. Custom-drawn flash — once booked into a single client, it never repeats. Status: ${STATUS_EN[design.status]}.`;

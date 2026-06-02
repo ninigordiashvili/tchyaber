@@ -24,6 +24,17 @@ const icons: Record<string, React.ReactNode> = {
       <path d="M3 11l18-7-3 16-6-3-3 5-2-6 11-8" />
     </svg>
   ),
+  WhatsApp: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4">
+      <path d="M3 21l1.6-5.4A8.5 8.5 0 1 1 9 19.4L3 21z" strokeLinejoin="round" />
+      <path d="M8.5 9.2c.4 1.7 1.4 3.3 2.8 4.4 1 .8 2.4 1.4 3.7 1.6.4 0 1-.2 1.4-.5l.6-.6c.2-.2.2-.4 0-.6l-1.5-1c-.2-.1-.5-.1-.7 0l-.5.4c-.2.2-.4.2-.6 0-.8-.6-1.5-1.3-2-2.1-.2-.2-.2-.4 0-.6l.4-.5c.1-.2.2-.5 0-.7l-1-1.5c-.2-.2-.4-.2-.6 0l-.6.6c-.3.4-.5 1-.4 1.5z" strokeLinejoin="round" />
+    </svg>
+  ),
+  Facebook: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" strokeLinejoin="round" />
+    </svg>
+  ),
   Email: (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4">
       <rect x="3" y="5" width="18" height="14" />
@@ -71,19 +82,6 @@ export default function Contact() {
               </span>
             </motion.a>
           ))}
-        </div>
-
-        <div className={styles.cta}>
-          <div>
-            <span className="bracket-label">{t("contact.ctaEyebrow")}</span>
-            <p className={styles.ctaText} style={{ whiteSpace: "pre-line" }}>{t("contact.ctaText")}</p>
-          </div>
-          <a href="https://t.me/tchyaber" className={styles.ctaBtn}>
-            <span>{t("contact.ctaBtn")}</span>
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="currentColor" strokeWidth="1.4" />
-            </svg>
-          </a>
         </div>
       </div>
     </section>

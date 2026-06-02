@@ -31,7 +31,7 @@ export default function Catalogue() {
             <span className={styles.rowTitle}>{t("catalogue.worksTitle")}</span>
             <span className={styles.rowMeta}>// {works.length} {t("catalogue.archived")}</span>
           </div>
-          <div className={styles.grid}>
+          <div className={`${styles.grid} ${styles.gridWorks}`}>
             {rowWorks.map((w, i) => {
               const isFeatured = i === 0;
               return (
@@ -118,7 +118,7 @@ export default function Catalogue() {
                 >
                   <div className={styles.cardImage}>
                     <Image
-                      src="/designs/mockup.png"
+                      src="/designs/mockup.avif"
                       alt={`${d.title} — ${d.style} tattoo design for ${d.placement} (${d.size}) by Tchyaber, Tbilisi`}
                       fill
                       sizes="(max-width: 900px) 50vw, 20vw"

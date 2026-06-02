@@ -66,6 +66,15 @@
   align-items: stretch;
 }
 
+/* Works row: featured spans 2 cols (wider landscape) on the same row as the other 3 cards */
+.grid.gridWorks .cardFeaturedWrap {
+  grid-column: span 2;
+}
+
+.grid.gridWorks .cardFeatured .cardImage {
+  aspect-ratio: 16 / 9;
+}
+
 .card {
   position: relative;
   display: flex;

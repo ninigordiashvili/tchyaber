@@ -7,10 +7,10 @@ import styles from "./Hero.module.css";
 import { useT } from "@/lib/i18n";
 
 const floatCards = [
-  { src: "/hero/01.png", code: "// 042", pos: "tl", label: "FULL · 02" },
-  { src: "/hero/02.png", code: "// 037", pos: "tr", label: "TORSO · 01" },
-  { src: "/hero/03.png", code: "// 058", pos: "bl", label: "BACK · 03" },
-  { src: "/hero/04.png", code: "// 061", pos: "br", label: "LEGS · 04" },
+  { src: "/hero/01.avif", code: "// 042", pos: "tl", label: "FULL · 02" },
+  { src: "/hero/02.avif", code: "// 037", pos: "tr", label: "TORSO · 01" },
+  { src: "/hero/03.avif", code: "// 058", pos: "bl", label: "BACK · 03" },
+  { src: "/hero/04.avif", code: "// 061", pos: "br", label: "LEGS · 04" },
 ];
 
 export default function Hero() {
@@ -203,7 +203,7 @@ export default function Hero() {
                 <div className={styles.scanlines} aria-hidden />
                 <div className={styles.portrait}>
                   <Image
-                    src="/hero/portrait.png"
+                    src="/hero/portrait.avif"
                     alt="Tchyaber, tattoo artist based in Tbilisi, Georgia"
                     fill
                     sizes="(max-width: 900px) 70vw, 420px"
@@ -289,7 +289,7 @@ export default function Hero() {
             <p className={styles.lede}>{t("hero.lede")}</p>
 
             <div className={styles.ctas}>
-              <a href={`/${lang}/book`} className={styles.ctaPrimary}>
+              <a href={`/${lang}#about`} className={styles.ctaPrimary}>
                 <span>{t("hero.ctaBook")}</span>
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                   <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="currentColor" strokeWidth="1.4" />
